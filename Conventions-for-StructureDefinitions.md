@@ -143,6 +143,21 @@ Shared Health Summary Implementation Guide
 
 Personal Health Records Implementation Guide
 
+# Description convention
+Description is to be populated as well formatted markdown:
+
+```<purpose and description paragraph>``` e.g.
+
+> The purpose of this profile is to provide a summary statement for a medication including asserting negation for a specific medication. It is intentional that detailed medication information have not been included; this is intended to be a short summary.
+
+```<must support declarations>``` i.e.
+
+```&#xa;&#xa;#### Must Support&#xa;&#xa;In the context of this profile [Must Support](http://hl7.org/fhir/STU3/conformance-rules.html#mustSupport) SHALL be interpreted as follows:&#xa;&#xa;* The system SHALL be capable of including the element when authoring a resource where data is available&#xa;&#xa;* The system SHALL be able to store and retrieve the elements&#xa;&#xa;* The system SHALL be able to process resources containing the elements```
+
+_Please note that the description including must support declarations with markdown formatting will need to be added to a profile via a manual editor e.g. oXygen, as Forge adds its own markdown to already existing markdown._
+
+As "&#xa;" is the HTML representation of a line feed (new line), in the IG Published output these Unicode characters will appear as an actual new line (the description will 'appear' stripped of these characters).
+
 
 # Invariant key convention
 ```inv-dh-<abbreviated resource name using first three letters of each capitalised term>-xy```
