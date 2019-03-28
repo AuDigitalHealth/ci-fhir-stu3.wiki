@@ -3,8 +3,8 @@ This page describes conventions and principles for StructureDefinitions in this 
 # Metadata conventions for StructureDefinitions
 |Element|Include|Conventions|
 |--------|--------|----------|
-|[id](http://hl7.org/fhir/STU3/resource-definitions.html#Resource.id)|**Y**|'''<resourcename>-<usecase>-<major version>, or <resourcename>-<usecase>-<usecase>-<major version>'''. See detailed conventions later on in this page.|
-|[url](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.url)|**Y**|All Agency defined FHIR profiles and extensions SHALL include the canonical URL that always identifies the resource. The canonical URL for all Agency profiles shall be in the format '''<namespace>/<id>'''. The namespace is "http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition" See detailed conventions later on in this page.|
+|[id](http://hl7.org/fhir/STU3/resource-definitions.html#Resource.id)|**Y**|```<resourcename>-<usecase>-<major version>```, or ```<resourcename>-<usecase>-<usecase>-<major version>```. See detailed conventions later on in this page.|
+|[url](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.url)|**Y**|All Agency defined FHIR profiles and extensions SHALL include the canonical URL that always identifies the resource. The canonical URL for all Agency profiles shall be in the format ```<namespace>/<id>```. The namespace is "http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition" See detailed conventions later on in this page.|
 |[identifier](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.identifier)|**N**|We have no additional identifiers for structure definitions.|
 |[version](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.version)|**Y**|X.Y.Z where X, Y and Z are non-negative integers and MUST NOT contain leading zeroes. See detailed conventions later on in this page.|
 |[name](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.name)|**Y**|See detailed conventions later on in this page.|
