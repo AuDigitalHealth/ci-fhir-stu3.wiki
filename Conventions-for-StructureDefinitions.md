@@ -65,3 +65,57 @@ Some examples of canonical URLS for extensions in this repository:
 http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/extension-immunization-cancellationperiod
 http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/extension-dateinitialregistration
 ```
+
+# Name convention
+Name is a machine readable name identifying the artefact. The name is usable as an identifier of the structure. It does not have to be unique. It can include alpha-numeric characters to ensure it is computer friendly.  
+
+The convention for name is that it is to be a natural language abbreviated description in upper camel case and with no whitespaces. Name always beings with the with the resource/extension name first.
+
+Some examples are
+PatientIHI
+
+RelatedPersonIdent
+
+MedicationRequestPharmaceuticalBenefitsScheme
+
+ReferralVictoriaHealth
+
+ExtensionDonationProvision
+
+CompositionSHS
+
+ImplementationGuideSHS
+
+ImplementationGuidePersonalHealthRecords
+
+# Title convention
+Title is a short, descriptive, user-friendly title for the artefact. 
+
+The convention for title is to be a full human readable description in title case, that is grammatically correct, preferably with full expansion of any abbreviations included in the name unless those expansions are foreign to readers.
+
+Some examples are
+
+Patient with Mandatory IHI
+
+RelatedPerson with Mandatory Identifier
+
+PBS Claim Prescription Data
+
+Victoria Health Jurisdictional Referral
+
+Organ Donation Provision
+
+Shared Health Summary Implementation Guide
+
+Personal Health Records Implementation Guide
+
+
+# Invariant key convention
+```inv-dh-<abbreviated resource name using first three letters of each capitalised term>-xy```
+
+e.g.
+
+Immunization profile invariant: inv-dh-imm-01
+RelatedPerson invariant: inv-dh-relper-03
+
+Use the same abbreviation that the FHIR resource uses in invariants
