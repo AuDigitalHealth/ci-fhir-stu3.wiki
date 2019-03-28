@@ -119,3 +119,11 @@ Immunization profile invariant: inv-dh-imm-01
 RelatedPerson invariant: inv-dh-relper-03
 
 Use the same abbreviation that the FHIR resource uses in invariants
+
+# Slice name convention
+The FHIR standard defines rules on naming slices: http://hl7.org/fhir/elementdefinition-definitions.html#ElementDefinition.sliceName
+
+Additionally, slice names in the our profiles will be in:
+* camel case starting with a lower case letter; for example, organDonationConsent, specificOrganOrTissue,
+* decided on a case by case basis, for a specific use case
+
