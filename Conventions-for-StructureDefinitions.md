@@ -31,6 +31,8 @@ legend for Include column:
 
 **N** - never include
 
+_Additionally we do not intend to complete any meta elements - these are out of scope for authoring profile metadata. This content is maintained by the infrastructure and any manually provided values are expected to be overwritten by that infrastructure._
+
 
 # Version convention
 All StructureDefinitions incl ImplementationGuide will be consistently versioned in accordance with the [Semantic Versioning Specification](https://semver.org/).
