@@ -33,7 +33,7 @@ Examples of hyperlink text:
 |[language](http://hl7.org/fhir/STU3/resource-definitions.html#Resource.language)|**S**|Sometimes include if the resource doesn't have a profile it is required to conform to that governs this element - always conform to the profile.|
 |[text](http://hl7.org/fhir/STU3/domainresource-definitions.html#DomainResource.text)|**S**|Almost always include, unless the resource is contained (contained resources aren't allowed to include text). This should most often be handcrafted but occasionally be generated.|
 |identifier|**S**|here a resource, e.g. Observation or Composition, has an identifier element this should often, but not always, be populated. Mix up the conventions a bit including national or local identifiers and uuids vs oids vs meaningful unique phrases etc.|
-status|**Y**|Where a resource, e.g. MedicationStatement, has a status element this should always be populated even if the profile or resource do not mandate it.|
+|status|**Y**|Where a resource, e.g. MedicationStatement, has a status element this should always be populated even if the profile or resource do not mandate it.|
 
 legend for Include column:
 
