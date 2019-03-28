@@ -1,4 +1,36 @@
-This page describes conventions and principles for example resources in this repository.
+This page describes conventions and principles for StructureDefinitions in this repository.
+
+# Metadata conventions for StructureDefinitions
+|Element|Include|Conventions|
+|--------|--------|----------|
+|[id](http://hl7.org/fhir/STU3/resource-definitions.html#Resource.id)|**Y**|'''<resourcename>-<usecase>-<major version>, or <resourcename>-<usecase>-<usecase>-<major version>'''. See detailed conventions later on in this page.|
+|[url](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.url)|**Y**|All Agency defined FHIR profiles and extensions SHALL include the canonical URL that always identifies the resource. The canonical URL for all Agency profiles shall be in the format '''<namespace>/<id>'''. The namespace is "http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition" See detailed conventions later on in this page.|
+|[identifier](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.identifier)|**N**|We have no additional identifiers for structure definitions.|
+|[version](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.version)|**Y**|X.Y.Z where X, Y and Z are non-negative integers and MUST NOT contain leading zeroes. See detailed conventions later on in this page.|
+|[name](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.name)|**Y**|See detailed conventions later on in this page.|
+|[title](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.title)|**Y**|See detailed conventions later on in this page.|
+|[status](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.status)|**Y**|While in development and review it should be 'draft', and when published for use this should be 'active'.|
+|[experimental](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.experimental)|**Y**|While in development and review it should be 'true', and when published for use this should be 'false'.|
+|[date](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.experimental)|**F**|Should be populated when the it is published for approved use.|
+|[publisher](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.experimental)|**Y**|'Australian Digital Health Agency'|
+|[contact](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.experimental)|**Y**|contact.telecom system 'email'; contact.telecom value 'help@digitalhealth.gov.au'|
+|[description](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.description)|**Y**|To be populated as well formatted markdown: ```<purpose and description paragraph>``` and ```<must support declarations>```. See forthcoming content.|
+|[useContext](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.useContext)|**N**|Do not include.|
+|[jurisdiction](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.jurisdiction)|**N**|Do not include.|
+|[purpose](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.purpose)|**N**|Do not include.|
+|[copyright](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.copyright)|**Y**|See forthcoming content.|
+|[keyword](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.keyword)|**N**|Do not include.|
+|[fhirVersion](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.fhirVersion)|**Y**|'3.0.1'|
+
+
+legend for Include column:
+
+**Y** - always include
+
+**F** - include in final form of the artefact when published for use
+
+**N** - never include
+
 
 # Version convention
 All StructureDefinitions incl ImplementationGuide will be consistently versioned in accordance with the [Semantic Versioning Specification](https://semver.org/).
