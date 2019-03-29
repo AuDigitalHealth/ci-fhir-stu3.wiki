@@ -63,6 +63,7 @@ Working on:
 
 # Principles and Conventions
 The pages below outline principles and conventions underpinning the artefacts in this repository:
+* [Conventions for repository structures](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Conventions-for-repository-structures)
 * [Principles and assumptions when modelling](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Principles-and-assumptions-when-modelling)
 * [Conventions for StructureDefinitions](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Conventions-for-StructureDefinitions)
 * [Conventions and principles for example resources](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Conventions-and-principles-for-example-resources)
