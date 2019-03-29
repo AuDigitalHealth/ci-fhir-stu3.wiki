@@ -3,7 +3,7 @@ This page describes conventions and principles for files and folders in this rep
 # pages sub-folder naming conventions
 In the format: `pages/</ImplementationGuideName>`, where ImplementationGuideName is the natural language implementation guide name in upper camel case and with no white spaces. 
 
-for example:
+Some examples of pages sub-folder names:
 * pages/SharedHealthSummary
 * pages/EventSummary
 * pages/PersonalHealthRecords
@@ -11,7 +11,7 @@ for example:
 # output sub-folder naming conventions
 In the format: `output/</ImplementationGuideName>`, where ImplementationGuideName is the natural language implementation guide name in upper camel case and with no white spaces. 
 
-for example:
+Some examples of output sub-folder names:
 * output/SharedHealthSummary
 * output/EventSummary
 * pages/PersonalHealthRecords
