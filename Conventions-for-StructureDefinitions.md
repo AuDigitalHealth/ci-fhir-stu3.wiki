@@ -44,7 +44,7 @@ Each element must increment by an integer, i.e. add by one from their pre-increm
 
 Example showing two sequential increments of the minor version number element: 1.9.0, 1.10.0, 1.11.0.
 
-When a version content is released as Approved, it cannot be modified without incrementing the version number. Any modification must be released as a new version.
+When a version content is released as 'Approved', it cannot be modified without incrementing the version number. Any modification must be released as a new version.
 
 ## Major version increment
 Major version increments every time an incompatible, breaking change is made. Every time the major version changes, minor and patch version must reset to 0. A breaking change is one where some possible instances that conform to the old specification do not conform to the new specification. Examples of major version changes are: 
@@ -79,26 +79,23 @@ The id is all lower case with no white spaces and ends on the major version inte
 The id does not include a prefix or a publisher abbreviation "-dh" with the exception of base profiles which shall have "-dh-base", ```<usecase>``` will be decided on a case by case base, it does not have to be a full word and can include meaningful abbreviations.
 
 Some examples of canonical URLS for profiles in this repository:
-```
-http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/patient-ihi-1
-http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/device-dh-base-1
-http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/composition-air-1
-http://ns.electronichealth.net.au/ci/fhir/4.0/StructureDefinition/composition-referral-p2p-4
-http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/composition-referral-vichealth-1
-http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/implementationguide-referral-1
-http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/implementationguide-shs-1
-http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/implementationguide-personalhealthrecords-1
-```
+* http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/patient-ihi-1
+* http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/device-dh-base-1
+* http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/composition-air-1
+* http://ns.electronichealth.net.au/ci/fhir/4.0/StructureDefinition/composition-referral-p2p-4
+* http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/composition-referral-vichealth-1
+* http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/implementationguide-referral-1
+* http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/implementationguide-shs-1
+* http://ns.electronichealth.net.au/ci/fhir/3.0/StructureDefinition/implementationguide-personalhealthrecords-1
 
 _Note the id convention for extensions also follows the above pattern and is further refined to clearly identify an extension and it's context._
 
 id is in the following format: ```extension-<context (resource/datatype)>-<purpose>```, or  ```extension-<something meaningful>```
 
 Some examples of canonical URLS for extensions in this repository:
-```
-http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/extension-immunization-cancellationperiod
-http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/extension-dateinitialregistration
-```
+* http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/extension-immunization-cancellationperiod
+* http://ns.electronichealth.net.au/ci/fhir/StructureDefinition/extension-dateinitialregistration
+
 
 # Name convention
 Name is a machine readable name identifying the artefact. The name is usable as an identifier of the structure. It does not have to be unique. It can include alpha-numeric characters to ensure it is computer friendly.  
@@ -106,42 +103,28 @@ Name is a machine readable name identifying the artefact. The name is usable as 
 The convention for name is that it is to be a natural language abbreviated description in upper camel case and with no whitespaces. Name always beings with the with the resource/extension name first.
 
 Some examples are
-PatientIHI
-
-RelatedPersonIdent
-
-MedicationRequestPharmaceuticalBenefitsScheme
-
-ReferralVictoriaHealth
-
-ExtensionDonationProvision
-
-CompositionSHS
-
-ImplementationGuideSHS
-
-ImplementationGuidePersonalHealthRecords
+* PatientIHI
+* RelatedPersonIdent
+* MedicationRequestPharmaceuticalBenefitsScheme
+* ReferralVictoriaHealth
+* ExtensionDonationProvision
+* CompositionSHS
+* ImplementationGuideSHS
+* ImplementationGuidePersonalHealthRecords
 
 # Title convention
 Title is a short, descriptive, user-friendly title for the artefact. 
 
 The convention for title is to be a full human readable description in title case, that is grammatically correct, preferably with full expansion of any abbreviations included in the name unless those expansions are foreign to readers.
 
-Some examples are
-
-Patient with Mandatory IHI
-
-RelatedPerson with Mandatory Identifier
-
-PBS Claim Prescription Data
-
-Victoria Health Jurisdictional Referral
-
-Organ Donation Provision
-
-Shared Health Summary Implementation Guide
-
-Personal Health Records Implementation Guide
+Some examples are:
+* Patient with Mandatory IHI
+* RelatedPerson with Mandatory Identifier
+* PBS Claim Prescription Data
+* Victoria Health Jurisdictional Referral
+* Organ Donation Provision
+* Shared Health Summary Implementation Guide
+* Personal Health Records Implementation Guide
 
 # Description convention
 description is to be populated as well formatted markdown:
@@ -175,9 +158,8 @@ If the StructureDefinition includes content from LOINC then the following statem
 ```inv-dh-<abbreviated resource name using first three letters of each capitalised term>-xy```
 
 e.g.
-
-Immunization profile invariant: inv-dh-imm-01
-RelatedPerson invariant: inv-dh-relper-03
+* Immunization profile invariant: inv-dh-imm-01
+* RelatedPerson invariant: inv-dh-relper-03
 
 Use the same abbreviation that the FHIR resource uses in invariants
 
