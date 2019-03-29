@@ -9,7 +9,7 @@ This page describes conventions and principles for example resources in this rep
 * A profile / implementation guide SHOULD demonstrate a range of supplied data e.g. detailed structure, little structure, coded vs text etc.This page provides a description of the principles and conventions our artefacts. 
 # Conventions for example files
 ## Hyperlink text
-The hyperlink for a document or list type should be in the convention <profile title> example <no.> (<type of referencing>), the no. only changes if the clinical content is different so there could be multiple instances of a no. 3 if there are different types of referencing displayed such as contained or bundle or reference by absolute uri. The numbers in <no.> will be used to match examples between the FHIR IG and CDA-IG so they have some significance.
+The hyperlink for a document or list type should be in the convention `<profile title> example <no.> (<type of referencing>)`, the no. only changes if the clinical content is different so there could be multiple instances of a no. 3 if there are different types of referencing displayed such as contained or bundle or reference by absolute uri. The numbers in `<no.>` will be used to match examples between the FHIR IG and CDA-IG so they have some significance.
 
 Examples of hyperlink text:
 * Shared Health Summary example 1 (Bundle)
