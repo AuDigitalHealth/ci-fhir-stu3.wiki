@@ -1,6 +1,6 @@
 This page describes conventions and principles for example resources in this repository.
 # Principles
-* An example SHALL conform to the profile it is an example of... the below conventions are in addition to profile requirements
+* An example SHALL conform to the profile it is an example of. The below conventions are in addition to profile requirements
 * An example SHALL be valid FHIR
 * Examples SHOULD be semantically internally consistent as much as is possible
 * A profile / implementation guide SHOULD have greater than five examples
