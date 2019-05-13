@@ -60,6 +60,19 @@ Working on:
 * example resources
 * FHIRPath for invariants
 
+## Shared Medicines List FHIR IG
+Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). 
+
+An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
+ 
+
+Working on:
+* implementation guide look and feel
+* usage scenarios and implementation guidance to support implementation
+* mapping to information requirements
+* example resources
+* FHIRPath for invariants
+
 
 # Principles and Conventions
 The pages below outline principles and conventions underpinning the artefacts in this repository:
