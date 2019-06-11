@@ -15,7 +15,6 @@ Australian realm implementation guide of the HL7TM FHIR® specification to repre
 A SHS is a health summary authored by a nominated provider, that contains key pieces of information about an individual’s health status and is useful to a wide range of providers in assessing individuals and delivering care.
 
 Working on:
-* implementation guide look and feel
 * usage scenarios and implementation guidance to support implementation
 * example resources
 * FHIRPath for invariants
@@ -26,7 +25,6 @@ Australian realm implementation guide of the HL7TM FHIR® specification to repre
 An ES is an event summary authored by a nominated provider, that contains key pieces of information about an individual’s health status and is useful to a wide range of providers in assessing individuals and delivering care.
 
 Working on:
-* implementation guide look and feel
 * usage scenarios and implementation guidance to support implementation
 * mapping to information requirements
 * example resources
@@ -40,7 +38,6 @@ A PHS is a healthcare summary about the individual's allergies and medications w
 A PHN is narratives about the patient's healthcare information recorded by the patient or their authorised representative within the system. This helps the patient or their authorised representative to keep track of patient health information within the system.
 
 Working on:
-* implementation guide look and feel
 * usage scenarios and implementation guidance to support implementation
 * mapping to information requirements
 * example resources
@@ -55,8 +52,8 @@ An ACP document is a copy of a statement of an individual's decisions about thei
 An ACDCR is a record of the custodians of an individual's advance care directive.
 
 Working on:
-* still to create a draft implementation guide
 * still to create Composition profile for Advance Care Directive Custodian Record
+* usage scenarios and implementation guidance to support implementation
 * example resources
 * FHIRPath for invariants
 
