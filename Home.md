@@ -70,6 +70,19 @@ Working on:
 * example resources
 * FHIRPath for invariants
 
+## Prescription and Dispense Record Lists FHIR IG
+Australian realm implementation guide of the HL7TM FHIR® specification to support exchange of prescription / dispense lists as a supported medicines list:
+* exchange of a list of prescriptions
+* exchange of a list of dispense records
+* exchange of a list of prescriptions and dispense records 
+
+Working on:
+* profile for prescription list, dispense list, provenance, composition wrappers (if desired)
+* terminology to 'type' the lists
+* usage scenarios and implementation guidance to support implementation
+* example resources
+* FHIRPath for invariants
+
 
 # Principles and Conventions
 The pages below outline principles and conventions underpinning the artefacts in this repository:
