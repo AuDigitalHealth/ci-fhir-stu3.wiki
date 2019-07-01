@@ -26,7 +26,6 @@ An ES is an event summary authored by a nominated provider, that contains key pi
 
 Working on:
 * usage scenarios and implementation guidance to support implementation
-* mapping to information requirements
 * example resources
 * FHIRPath for invariants
 
@@ -39,7 +38,6 @@ A PHN is narratives about the patient's healthcare information recorded by the p
 
 Working on:
 * usage scenarios and implementation guidance to support implementation
-* mapping to information requirements
 * example resources
 * FHIRPath for invariants
 
@@ -83,6 +81,12 @@ Working on:
 * example resources
 * FHIRPath for invariants
 
+# Future work
+* Support exchange of diagnostic imaging reports in FHIR
+* Support exchange of pathology reports in FHIR
+* Support exchange of discharge summaries in FHIR
+* Supporting a co-authored, shared, living medicines list
+* Supporting a co-authored, shared, living allergies lists 
 
 # Principles and Conventions
 The pages below outline principles and conventions underpinning the artefacts in this repository:
