@@ -50,7 +50,6 @@ An ACP document is a copy of a statement of an individual's decisions about thei
 An ACDCR is a record of the custodians of an individual's advance care directive.
 
 Working on:
-* still to create Composition profile for Advance Care Directive Custodian Record
 * usage scenarios and implementation guidance to support implementation
 * example resources
 * FHIRPath for invariants
