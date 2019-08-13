@@ -42,3 +42,58 @@ legend for Include column:
 **F** - include in final form of the artefact when published for use
 
 **N** - never include
+
+# Conventions and guidance on example values
+## When producing contained examples
+When producing 'contained' examples attention needs to be paid to the value in each of the contained resources. Some examples should have proper globally unique identifiers and some should have non-standard ids that only make sense / are unique in that file e.g. "Patient01" or "Bob".
+
+Containment is intended for resources that do not have an independent existence from their container. See http://hl7.org/fhir/STU3/references.html#contained and the same in R4. We need examples that demonstrate the guidance in the FHIR standard -  contained resources that do not have robust identifiers, and use identifiers that are clearly only unique within the content of the container.
+
+However contained examples with proper globally unique ids as this is the most common implementation in AU at the moment including MHR mobile gateway which is why we have some examples that don't follow the FHIR guidance but demonstrate an ok way to do contained resources the way the Australian implementations are using containment in practice.
+
+## When using example URLs
+Use the following second level domain names for examples as appropriate:
+* example.com
+* example.net
+* example.org
+* example.edu
+
+This supports examples such as: example.edu/au, hospital.example.org, mobile.healthrecords.example.com/cust00123, wyle.e.cyote@mail.acme.example.net
+
+## When including example email addresses
+Example email addresses can be made up of the following:
+* a Gmail address that has a username less than six letters long. Gmail doesn't allow usernames that short, so this approach ensures that you're not accidentally giving a real username. For example, you can use liz@gmail.com or darcy@gmail.com.
+* an address ending in a registered example domain. For example you can use liz@example.com or darcy@example.edu
+
+## When including Australian phone numbers
+All example Australian phone numbers should be selected from the numbers set aside by the Australian Communications and Media Authority. They are currently documented here: https://www.acma.gov.au/Citizen/Phones/Numbers/Special-numbers/fictitious-numbers-for-radio-film-and-television-i-acma
+
+## When including an HI identifier
+These example values should be used in examples that are consistent with the persona where possible, e.g. an IHI always has an associated name and address etc. though this may not always be possible. See DigitalHealth_HITestdata_072019.xlsx for the personas available. These HI values are assigned in the vendor environment but are not accessible in production.
+
+When including an IHI there are seven values assigned to CI for use in documentation and examples
+* 8003608833357361
+* 8003608833564727
+* 8003608166895854
+* 8003608833564735
+* 8003608000228437
+* 8003608000228445
+* 8003608333563104
+
+When including an HPI-I there are seven values assigned to CI for use in documentation and examples
+* 8003619900015717
+* 8003618233375103
+* 8003616566708106
+* 8003611566708354
+* 8003618233375111
+* 8003619900041630
+* 8003614900041243
+
+When including an HPI-O there are seven values assigned to CI for use in documentation and examples
+* 8003621566684455
+* 8003623233366565
+* 8003626566699734
+* 8003623233366573
+* 8003626566699742
+* 8003621566699776
+* 8003629900033370
