@@ -6,14 +6,6 @@ We are in the process of transitioning to R4 as our primary version of FHIR. A v
 Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into a cleaner baseline and then frozen. All new work, such as the forthcoming Discharge Summary work, will be in R4.
 
 # Current and ongoing work
-## Implementation guide look and feel
-Working on:
-* developing the template and style sheets 
-* presentation of profile lists and extension lists
-* presenting examples for each profile in a nice hyperlinked table in an examples tab
-* traceability between StructureDefinitions and information requirements
-* presenting must support requirements, and wording of must support requirements  
- 
 ## Shared Health Summary FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Health Summary (SHS). 
 
