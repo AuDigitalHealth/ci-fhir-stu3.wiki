@@ -23,7 +23,6 @@ An ES is an event summary authored by a nominated provider, that contains key pi
 
 Working on:
 * usage scenarios and implementation guidance to support implementation
-* example resources
 * FHIRPath for invariants
 
 ## Personal Health Records FHIR IG
@@ -35,7 +34,6 @@ A PHN is narratives about the patient's healthcare information recorded by the p
 
 Working on:
 * usage scenarios and implementation guidance to support implementation
-* example resources
 * FHIRPath for invariants
 
 
@@ -69,10 +67,8 @@ Australian realm implementation guide of the HL7TM FHIR® specification to suppo
 * exchange of a list of prescriptions and dispense records 
 
 Working on:
-* profile for prescription list, dispense list, provenance, composition wrappers (if desired)
-* terminology to 'type' the lists
+* profile for provenance, composition wrappers (if desired)
 * usage scenarios and implementation guidance to support implementation
-* example resources
 * FHIRPath for invariants
 
 # Future work (to be R4)
