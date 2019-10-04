@@ -6,6 +6,17 @@ We are in the process of transitioning to R4 as our primary version of FHIR. A v
 Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into a cleaner baseline and then frozen. All new work, such as the forthcoming Discharge Summary work, will be in R4.
 
 # Current and ongoing work
+## Shared Medicines List FHIR IG
+Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). 
+
+An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
+
+The specification is in development to support the Pharmacist Shared Medicines List (PSML) work.
+
+Working on:
+* assurance and testing of the specification for the PSML work
+* mappings into HL7 CDA R2 to support a FHIR-driven CDA implementation guide for a Shared Medicines List
+
 ## Shared Health Summary FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Health Summary (SHS). 
 
@@ -15,6 +26,7 @@ Working on:
 * usage scenarios and implementation guidance to support implementation
 * example resources
 * FHIRPath for invariants
+* mappings into HL7 CDA R2 to support a FHIR-driven CDA implementation guide
 
 ## Event Summary FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent an Event Summary (ES). 
@@ -24,6 +36,7 @@ An ES is an event summary authored by a nominated provider, that contains key pi
 Working on:
 * usage scenarios and implementation guidance to support implementation
 * FHIRPath for invariants
+* mappings into HL7 CDA R2 to support a FHIR-driven CDA implementation guide
 
 ## Personal Health Records FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Person Health Summary (PHS) and a Personal Health Note (PHN).
@@ -35,6 +48,7 @@ A PHN is narratives about the patient's healthcare information recorded by the p
 Working on:
 * usage scenarios and implementation guidance to support implementation
 * FHIRPath for invariants
+* mappings into HL7 CDA R2 to support a FHIR-driven CDA implementation guide
 
 
 ## Advance Care Records FHIR IG
@@ -49,17 +63,6 @@ Working on:
 * example resources
 * FHIRPath for invariants
 
-## Shared Medicines List FHIR IG
-Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). 
-
-An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
-
-Working on:
-* implementation guide look and feel
-* usage scenarios and implementation guidance to support implementation
-* mapping to information requirements
-* example resources
-
 ## Prescription and Dispense Record Lists FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to support exchange of prescription / dispense lists as a supported medicines list:
 * exchange of a list of prescriptions
@@ -70,6 +73,7 @@ Working on:
 * profile for provenance, composition wrappers (if desired)
 * usage scenarios and implementation guidance to support implementation
 * FHIRPath for invariants
+* mappings into HL7 CDA R2 to support a FHIR-driven CDA implementation guide
 
 # Future work (to be R4)
 * Support exchange of diagnostic imaging reports in FHIR
