@@ -1,6 +1,4 @@
-We are in the process of transitioning to R4 as our primary version of FHIR. A very early ci-fhir-r4 repository is now available with the beginnings of Event Summary.
-
-Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into a cleaner baseline and then frozen. All new work, such as the forthcoming Discharge Summary work, will be in R4.
+We are in the process of transitioning to R4 as our primary version of FHIR.
 
 ## FHIR STU3 
 Work on FHIR STU3 will consist of three streams:
