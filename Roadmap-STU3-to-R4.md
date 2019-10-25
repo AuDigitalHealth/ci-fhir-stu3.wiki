@@ -12,7 +12,10 @@ This work is intended to be completed by January 2020.
 Planned scope:
 * Alignment of standard draft informative material (Guidance, Conformance, Downloads, etc.) in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
 * Correction of known defects in STU3 profiles:
-  * dd
+  * Correct invariants with absolute paths to be relative
+  * Add missing invariants on the Reference type, e.g. invariant on Condition to constrain the references of Condition.recorder & Condition.subject
+  * Correct fixedCodeableConcept instances to be fixedCode and fixedSystem on code.coding
+  * Ensure profiles are FORGE compliant
 * Addition of known issues to the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
 * Clean-up of draft usage scenario and implementation guidance in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
 * Correction of defects in examples used in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
