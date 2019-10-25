@@ -1,4 +1,3 @@
-# Road map - DRAFT
 Here is a rough road map of coming features and directions with the CI FHIR development.
 
 ## FHIR STU3 Profiles
