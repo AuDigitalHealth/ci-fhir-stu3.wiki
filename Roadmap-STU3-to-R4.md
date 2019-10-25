@@ -1,13 +1,22 @@
-We are in the process of transitioning to R4 as our primary version of FHIR.
+# Roadmap
+We are in the process of transitioning to R4 as our primary version of FHIR:
+* Baseline and freeze ci-fhir-stu3 
+* Transition to R4
+* BAU in ci-fhir-r4
 
-## FHIR STU3 
-Work on FHIR STU3 will consist of three streams:
-* Shared Medicines List release for Pharmacist Shared Medicines List end product
-* Baseline set of profiles and FHIR implementation guides in STU3
+## Baseline and freeze ci-fhir-stu3 
+Primarily the baseline work in ci-fhir-stu3 is to wrap-up current profiles and implementation guides into a cleaner baseline and then frreze. All new work, such as the forthcoming Discharge Summary work, will be in R4.
 
-Primarily the baseline work in ci-fhir-stu3 is to wrap-up current profiles and implementation guides into a cleaner baseline and then frozen. All new work, such as the forthcoming Discharge Summary work, will be in R4.
+Planned scope:
+* Alignment of standard draft informative material (Guidance, Conformance, Downloads, etc.) in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
+* Correction of known defects in STU3 profiles:
+* Addition of known issues to 
 
-## FHIR R4
+## Transition to R4
+
+
+
+## BAU in ci-fhir-r4
 We are in the process of transitioning to R4 as our primary version of FHIR. A very early [ci-fhir-r4](https://github.com/AuDigitalHealth/ci-fhir-r4) repository is now available with the beginnings of Event Summary.
 
 ## Future work (to be R4)
