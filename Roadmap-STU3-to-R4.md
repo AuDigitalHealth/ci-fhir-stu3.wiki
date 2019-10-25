@@ -1,10 +1,13 @@
-Here is a rough road map of coming features and directions with the CI FHIR development.
+We are in the process of transitioning to R4 as our primary version of FHIR. A very early ci-fhir-r4 repository is now available with the beginnings of Event Summary.
 
-## FHIR STU3 Profiles
-TBD
-
-## FHIR STU3 Implementation Guides
 Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into a cleaner baseline and then frozen. All new work, such as the forthcoming Discharge Summary work, will be in R4.
+
+## FHIR STU3 
+Work on FHIR STU3 will consist of three streams:
+* Shared Medicines List release for Pharmacist Shared Medicines List end product
+* Baseline set of profiles and FHIR implementation guides in STU3
+
+Primarily the baseline work in ci-fhir-stu3 is to wrap-up current profiles and implementation guides into a cleaner baseline and then frozen. All new work, such as the forthcoming Discharge Summary work, will be in R4.
 
 ## FHIR R4
 We are in the process of transitioning to R4 as our primary version of FHIR. A very early [ci-fhir-r4](https://github.com/AuDigitalHealth/ci-fhir-r4) repository is now available with the beginnings of Event Summary.
