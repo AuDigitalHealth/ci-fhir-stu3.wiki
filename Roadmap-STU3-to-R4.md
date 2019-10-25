@@ -5,12 +5,17 @@ We are in the process of transitioning to R4 as our primary version of FHIR:
 * BAU in ci-fhir-r4
 
 ## Baseline and freeze ci-fhir-stu3 
-Primarily the baseline work in ci-fhir-stu3 is to wrap-up current profiles and implementation guides into a cleaner baseline and then frreze. All new work, such as the forthcoming Discharge Summary work, will be in R4.
+Primarily this work in ci-fhir-stu3 will wrap-up current profiles and implementation guides into a cleaner baseline and then freeze. All new work, such as the forthcoming Discharge Summary work, will be in R4.
+
+This work is intended to be completed by January 2020.
 
 Planned scope:
 * Alignment of standard draft informative material (Guidance, Conformance, Downloads, etc.) in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
 * Correction of known defects in STU3 profiles:
-* Addition of known issues to 
+  * dd
+* Addition of known issues to the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
+* Clean-up of draft usage scenario and implementation guidance in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
+* Correction of defects in examples used in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
 
 ## Transition to R4
 
