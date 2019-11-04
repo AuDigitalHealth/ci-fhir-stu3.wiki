@@ -1,11 +1,11 @@
 # Roadmap
 We are in the process of transitioning to R4 as our primary version of FHIR:
-* Baseline and freeze ci-fhir-stu3 
-* Transition to R4
+* (Baseline and freeze ci-fhir-stu3)[https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Roadmap-STU3-to-R4#baseline-and-freeze-ci-fhir-stu3---intended-to-be-completed-by-january-2020] 
+* (Transition to R4)[https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Roadmap-STU3-to-R4#transition-to-r4---intended-to-be-completed-by-dec-2020]
   * Establishment of HL7 AU Base Implementation Guide materials incl profiles, extensions - national level localisation and agreement of the representation of health information
   * Transition to R4 of Agency clinical informatics core resusable models that tailor the national level structures to support multiple implementation usage scenarios 
   * Development and publication of draft R4 Agency implementation guides for one or more implementation usage scenarios
-* BAU in ci-fhir-r4
+* (BAU in ci-fhir-r4)[https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Roadmap-STU3-to-R4#bau-in-ci-fhir-r4---intended-to-be-largely-in-this-stage-in-august-2020]
 
 _The above stages are not sequential._
 
