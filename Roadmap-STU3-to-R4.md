@@ -3,7 +3,7 @@ We are in the process of transitioning to R4 as our primary version of FHIR:
 * Baseline and freeze ci-fhir-stu3 
 * Transition to R4
   * Establishment of HL7 AU Base Implementation Guide materials incl profiles, extensions - national level localisation and agreement of the representation of health information
-  * Transition to R4 of Agency clinical informatics resusable models that tailor the national level structures to support multiple implementation usage scenarios 
+  * Transition to R4 of Agency clinical informatics core resusable models that tailor the national level structures to support multiple implementation usage scenarios 
   * Development and publication of draft R4 Agency implementation guides for one or more implementation usage scenarios
 * BAU in ci-fhir-r4
 
