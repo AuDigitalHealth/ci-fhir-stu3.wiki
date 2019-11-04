@@ -2,12 +2,16 @@
 We are in the process of transitioning to R4 as our primary version of FHIR:
 * Baseline and freeze ci-fhir-stu3 
 * Transition to R4
+  * Establishment of HL7 AU Base Implementation Guide materials incl profiles, extensions - national level localisation and agreement of the representation of health information
+  * Transition to R4 of Agency clinical informatics resusable models that tailor the national level structures to support multiple implementation usage scenarios 
+  * Development and publication of draft R4 Agency implementation guides for one or more implementation usage scenarios
 * BAU in ci-fhir-r4
 
-## Baseline and freeze ci-fhir-stu3 
-Primarily this work in ci-fhir-stu3 will wrap-up current profiles and implementation guides into a cleaner baseline and then freeze. All new work, such as the forthcoming Discharge Summary work, will be in R4.
+_The above stages are not sequential._
 
-This work is intended to be completed by January 2020.
+## Baseline and freeze ci-fhir-stu3 - intended to be completed by January 2020
+Primarily the remaining work in ci-fhir-stu3 will wrap-up current profiles and implementation guides into a cleaner STU3 baseline, addressing known defects that can be practicably actioned in the near term, and then freeze. 
+
 
 Planned scope:
 * Alignment of standard draft informative material (Guidance, Conformance, Downloads, etc.) in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
@@ -20,18 +24,30 @@ Planned scope:
 * Clean-up of draft usage scenario and implementation guidance in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
 * Correction of defects in examples used in the following FHIR implementation guides - Shared Health Summary, Event Summary, Personal Health Records, Advance Care Records, and Prescription and Dispense Record Lists.
 
-## Transition to R4
+## Transition to R4 - intended to be completed by Dec 2020
+* Investigate and establish new template-based publishing for FHIR-IGs
+* Collaboratively develop a set of R4 HL7 AU structures that are complete, correct, consistent, and sufficiently support known localisation requirements - this is not a 'port' it will re-examine the context, requirements, and design opportunities. The rough order of development is expected to be:
+  * Patient, Practitioner, PractitionerRole, Device, Organisation, RelatedPerson, AU Address
+  * Composition (this may not be required), Medication, MedicationStatement, Dosage
+  * Encounter, AllergyIntolerance, Condition, Procedure, Immunization, Location, HealthcareService
+  * Specimen, Diagnostic Observation, ImagingStudy, DiagnosticReport
+  * Medicines Lists, Allergy Lists, Problem Lists, Medical History Lists
+* Transition to R4 Agency clinical informatics reusable models that tailor the national level structures to support multiple implementation usage scenarios - this is not a 'port' it will re-examine the context, requirements, and design opportunities. The rough order of development is expected to be:
+  * 'Base' of Patient, Practitioner, PractitionerRole, Device, Organisation, RelatedPerson, Medication, MedicationStatement, Specimen, Location, HealthcareService
+  * 'Summary' of AllergyInterolance, Procedure, Condition, 
+  * 'Event' for encounter, medicines list
+* Development and publication of working draft R4 Agency implementation guides for one or more implementation usage scenarios. The scope of STU3 FHIR-IGs to be _transitioned_ are: Shared Health Summary, Event Summary, Shared Medicines List, and Personal Health Records. 
+  * Compositions of Event Summary, Shared Health Summary, Personal Health Summary, Personal Health Notes, Practitioner Authored Shared Medicines List
 
+## BAU in ci-fhir-r4 - intended to be largely in this stage in August 2020
+* Active membership in HL7 AU working groups continuing to evolve and mature the set of HL7 AU base structures on an ongoing basis via direct contribution, QA and testing of peer materials, design discussions, etc.
+* Continuous development of Agency clinical informatics resusable models is occurring in support of Agency work plans  
+* Reusable models are assembled using context grouping structures like List / Composition / Encounter profiles and published in wording draft implementation guides
 
-
-## BAU in ci-fhir-r4
-We are in the process of transitioning to R4 as our primary version of FHIR. A very early [ci-fhir-r4](https://github.com/AuDigitalHealth/ci-fhir-r4) repository is now available with the beginnings of Event Summary.
-
-## Future work (to be R4)
-* Transition the STU3 practitioner authored SML FHIR Implementation Guide into R4
-* Broaden the SML FHIR Implementation Guide to support additional usage scenarios including non-practitioner authoring entities
-* Support exchange of diagnostic imaging reports in FHIR
-* Support exchange of pathology reports in FHIR
-* Support exchange of discharge summaries in FHIR
+### Work is progressing on priority usage scenarios:
+* Broaden the SML FHIR Implementation Guide to support additional usage scenarios 
+* Support exchange of diagnostic imaging reports
+* Support exchange of pathology reports
+* Support exchange of discharge summaries
 * Supporting a co-authored, shared, living medicines list
 * Supporting a co-authored, shared, living allergies lists 
