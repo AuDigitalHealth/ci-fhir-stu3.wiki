@@ -1,6 +1,6 @@
 Welcome to the ci-fhir-stu3 wiki! This page provides an overview of current work, and provides links to pages on the principles and conventions for artefacts in this repository.
 
-# Notice - R4 is coming
+# R4 is coming
 We are in the process of transitioning to R4 as our primary version of FHIR - see the [roadmap](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Roadmap-STU3-to-R4). A very early [ci-fhir-r4](https://github.com/AuDigitalHealth/ci-fhir-r4) repository is now available with the beginnings of Event Summary.
 
 Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into a cleaner baseline and then frozen. All new work, such as the forthcoming Discharge Summary work, will be in R4.
