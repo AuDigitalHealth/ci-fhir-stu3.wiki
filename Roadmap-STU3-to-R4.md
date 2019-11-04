@@ -43,11 +43,10 @@ Planned scope:
 * Active membership in HL7 AU working groups continuing to evolve and mature the set of HL7 AU base structures on an ongoing basis via direct contribution, QA and testing of peer materials, design discussions, etc.
 * Continuous development of Agency clinical informatics resusable models is occurring in support of Agency work plans  
 * Reusable models are assembled using context grouping structures like List / Composition / Encounter profiles and published in wording draft implementation guides
-
-### Work is progressing on priority usage scenarios:
-* Broaden the SML FHIR Implementation Guide to support additional usage scenarios 
-* Support exchange of diagnostic imaging reports
-* Support exchange of pathology reports
-* Support exchange of discharge summaries
-* Supporting a co-authored, shared, living medicines list
-* Supporting a co-authored, shared, living allergies lists 
+* Work is progressing on priority usage scenarios:
+  * Broaden the SML FHIR Implementation Guide to support additional usage scenarios 
+  * Support exchange of diagnostic imaging reports
+  * Support exchange of pathology reports
+  * Support exchange of discharge summaries
+  * Supporting a co-authored, shared, living medicines list
+  * Supporting a co-authored, shared, living allergies lists 
