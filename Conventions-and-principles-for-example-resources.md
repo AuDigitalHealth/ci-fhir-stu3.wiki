@@ -97,3 +97,34 @@ When including an HPI-O there are seven values assigned to CI for use in documen
 * 8003626566699742
 * 8003621566699776
 * 8003629900033370
+
+## When including a PAI identifier
+When including a PAI-O there are six known test values values:
+* 8003640011000000
+* 8003640011000018
+* 8003640011000026
+* 8003640011000034
+* 8003640011000042
+* 8003640011000059
+
+When including a PAI-R there are six known test values values:
+* 8003640012000009
+* 8003640012000017
+* 8003640012000025
+* 8003640012000033
+* 8003640012000041
+* 8003640012000058
+
+When including a PAI-D there are six known test values values:
+* 8003640013000008
+* 8003640013000016
+* 8003640013000024
+* 8003640013000032
+* 8003640013000040
+* 8003640013000057
+
+### Production values vs Test values
+The test values of PAI identifiers are in a test arc arc of '1':
+* production PAI-O is in the format 8003640001xxxxxz, test PAI is 8003640011xxxxxz
+* production PAI-R is in the format 8003640002xxxxxz, test PAI-O is 8003640012xxxxxz
+* the production PAI-D is in the format 8003640003xxxxxz, test PAI-D is 8003640013xxxxxz
