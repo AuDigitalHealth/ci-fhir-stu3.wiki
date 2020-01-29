@@ -19,9 +19,9 @@ This page describes conventions and principles for StructureDefinitions in this 
 |[useContext](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.useContext)|**N**|Do not include.|
 |[jurisdiction](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.jurisdiction)|**N**|Do not include.|
 |[purpose](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.purpose)|**N**|Do not include.|
-|[copyright](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.copyright)|**Y**|'Copyright © 2019 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See https://creativecommons.org/licenses/by/4.0/.' plus if the profile has a code that is a fixed value from SNOMED CT then the required copyright shall follow the Agency statement. If the profile has a code that is fixed value from LOINC then the required copyright shall follow the Agency statement.|
+|[copyright](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.copyright)|**Y**|'Copyright © 2020 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See https://creativecommons.org/licenses/by/4.0/.' plus if the profile has a code that is a fixed value from SNOMED CT then the required copyright shall follow the Agency statement. If the profile has a code that is fixed value from LOINC then the required copyright shall follow the Agency statement.|
 |[keyword](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.keyword)|**N**|Do not include.|
-|[fhirVersion](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.fhirVersion)|**Y**|'3.0.1'|
+|[fhirVersion](http://hl7.org/fhir/STU3/structuredefinition-definitions.html#StructureDefinition.fhirVersion)|**Y**|'3.0.2'|
 
 
 legend for Include column:
