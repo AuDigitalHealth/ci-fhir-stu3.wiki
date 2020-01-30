@@ -7,9 +7,7 @@ Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into
 
 # Current and ongoing work
 ## Shared Medicines List FHIR IG
-Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). 
-
-An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
+Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
 
 The specification has now been frozen and released for trial use. Feedback and further development will occur in our R4 [ci-fhir-r4](https://github.com/AuDigitalHealth/ci-fhir-r4) repository. 
 
