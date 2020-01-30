@@ -11,11 +11,7 @@ Australian realm implementation guide of the HL7TM FHIR® specification to repre
 
 An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
 
-The specification is in development to support the Pharmacist Shared Medicines List (PSML) work.
-
-Working on:
-* assurance and testing of the specification for the PSML work
-* mappings into HL7 CDA R2 to support a FHIR-driven CDA implementation guide for a Shared Medicines List
+The specification has now been frozen and released for trial use. Feedback and further development will occur in our R4 [ci-fhir-r4](https://github.com/AuDigitalHealth/ci-fhir-r4) repository. 
 
 ## Shared Health Summary FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Health Summary (SHS). 
