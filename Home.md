@@ -27,10 +27,9 @@ Australian realm implementation guide of the HL7TM FHIR® specification to repre
 
 An ES is an event summary authored by a nominated provider, that contains key pieces of information about an individual’s health status and is useful to a wide range of providers in assessing individuals and delivering care.
 
-Working on:
-* usage scenarios and implementation guidance to support implementation
-* FHIRPath for invariants
-* mappings into HL7 CDA R2 to support a FHIR-driven CDA implementation guide
+A frozen STU3 draft baseline of Event Summary has been created as a release, found here: [ES-1.0.0-2020FEB](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/ES-1.0.0-2020FEB). 
+
+Future work will be directed using R4.
 
 ## Personal Health Records FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Person Health Summary (PHS) and a Personal Health Note (PHN).
