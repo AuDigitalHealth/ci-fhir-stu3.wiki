@@ -29,7 +29,7 @@ Altogether the identifier might look something like:
 <identifier>
     <type>
         <coding>
-            <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+            <system value="http://hl7.org/fhir/v2/0203"/>
             <code value="EI"/>
             <display value="Employee number"/>
         </coding>
@@ -65,7 +65,7 @@ Altogether the identifier might look something like:
 <identifier>
     <type>
         <coding>
-            <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+            <system value="http://hl7.org/fhir/v2/0203"/>
             <code value="MR"/>
             <display value="Medical record number"/>
         </coding>
