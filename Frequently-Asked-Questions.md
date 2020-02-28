@@ -1,6 +1,6 @@
 # Questions
-* How do I represent an HPI-O scoped identifier?
-* How do I represent an ABN-scoped identifier?
+* [How do I represent an HPI-O scoped identifier?](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Frequently-Asked-Questions#how-do-i-represent-an-hpi-o-scoped-identifier)
+* [How do I represent an ABN-scoped identifier?](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Frequently-Asked-Questions#how-do-i-represent-an-abn-scoped-identifier)
 
 ## How do I represent an HPI-O scoped identifier?
 ABN-scoped identifiers enable exchange of an organisation's local identifiers for things like a patient medical record. It is preferable that an organisation uses their own local system identifier namespace but if that is not available then an organisation can add their ABN or ACN to construct a legal globally unique identifier system for their local identifiers.
@@ -18,7 +18,7 @@ http://ns.electronichealth.net.au/id/hpio-scoped/service-provider-individual/1.0
 ### What does this look like in FHIR?
 There are three parts to the using an HPI-O-scoped identifier in FHIR. The ns.electronichealth.net.au namespace, the HPI-O, and the local identifier.  When sent as an [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) the ns.electronichealth.net.au namespace and the HPI-O are sent in the system:
 ```
-<system value="http://ns.electronichealth.net.au/id/hpio-scoped/service-provider-individual/1.0/ 8003621566684455" />
+<system value="http://ns.electronichealth.net.au/id/hpio-scoped/service-provider-individual/1.0/8003621566684455" />
 ```
 With the local identifier sent in the value:
 ```
@@ -35,7 +35,7 @@ Altogether the identifier might look something like:
         </coding>
         <text value="Employee Number"/>
     </type>
-    <system value="http://ns.electronichealth.net.au/id/hpio-scoped/service-provider-individual/1.0/8003621566684455 " />
+    <system value="http://ns.electronichealth.net.au/id/hpio-scoped/service-provider-individual/1.0/8003621566684455" />
     <value value="frankburns27" />
     <assigner>
         <display value="Test Medical Centre 123"/>
@@ -43,7 +43,7 @@ Altogether the identifier might look something like:
 </identifier>
 ```
 
-## How do I represent an ABN-scoped identifier ?
+## How do I represent an ABN-scoped identifier?
 ABN-scoped identifiers enable exchange of an organisation's local identifiers for things like a patient medical record. It is preferable that an organisation uses their own local system identifier namespace but if that is not available then an organisation can add their ABN or ACN to construct a legal globally unique identifier system for their local identifiers.
 
 The full list of available identifier namespaces can be found by browsing the ns.electronichealth.net.au identifier namespaces [identifier namespaces](http://ns.electronichealth.net.au/browse-identifiers.html); there are two ABN-scoped identifier namespaces available:
