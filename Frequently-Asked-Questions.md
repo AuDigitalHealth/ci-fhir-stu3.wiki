@@ -3,7 +3,7 @@
 * [How to represent an ABN-scoped identifier?](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Frequently-Asked-Questions#how-do-i-represent-an-abn-scoped-identifier)
 
 ## How to represent an HPI-O scoped identifier?
-ABN-scoped identifiers enable exchange of an organisation's local identifiers for things like a patient medical record. It is preferable that an organisation uses their own local system identifier namespace but if that is not available then an organisation can add their ABN or ACN to construct a legal globally unique identifier system for their local identifiers.
+HPI-O scoped identifiers enable exchange of an organisation's local identifiers for things like a patient medical record. It is preferable that an organisation uses their own local system identifier namespace but if that is not available then an organisation can add their HPI-O to construct a legal globally unique identifier system for their local identifiers.
 
 The full list of available identifier namespaces can be found by browsing the ns.electronichealth.net.au [identifier namespaces](http://ns.electronichealth.net.au/browse-identifiers.html); there are several HPI-O scoped identifier namespaces available:
 ```
