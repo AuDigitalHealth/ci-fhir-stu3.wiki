@@ -1,11 +1,11 @@
 # Questions
-* [How do I represent an HPI-O scoped identifier?](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Frequently-Asked-Questions#how-do-i-represent-an-hpi-o-scoped-identifier)
-* [How do I represent an ABN-scoped identifier?](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Frequently-Asked-Questions#how-do-i-represent-an-abn-scoped-identifier)
+* [How to represent an HPI-O scoped identifier?](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Frequently-Asked-Questions#how-do-i-represent-an-hpi-o-scoped-identifier)
+* [How to represent an ABN-scoped identifier?](https://github.com/AuDigitalHealth/ci-fhir-stu3/wiki/Frequently-Asked-Questions#how-do-i-represent-an-abn-scoped-identifier)
 
-## How do I represent an HPI-O scoped identifier?
+## How to represent an HPI-O scoped identifier?
 ABN-scoped identifiers enable exchange of an organisation's local identifiers for things like a patient medical record. It is preferable that an organisation uses their own local system identifier namespace but if that is not available then an organisation can add their ABN or ACN to construct a legal globally unique identifier system for their local identifiers.
 
-The full list of available identifier namespaces can be found by browsing the ns.electronichealth.net.au identifier namespaces [identifier namespaces](http://ns.electronichealth.net.au/browse-identifiers.html); there are several HPI-O scoped identifier namespaces available:
+The full list of available identifier namespaces can be found by browsing the ns.electronichealth.net.au [identifier namespaces](http://ns.electronichealth.net.au/browse-identifiers.html); there are several HPI-O scoped identifier namespaces available:
 ```
 http://ns.electronichealth.net.au/id/hpio-scoped/accessionnumber/1.0
 http://ns.electronichealth.net.au/id/hpio-scoped/dispense/1.0
@@ -43,10 +43,10 @@ Altogether the identifier might look something like:
 </identifier>
 ```
 
-## How do I represent an ABN-scoped identifier?
+## How to represent an ABN-scoped identifier?
 ABN-scoped identifiers enable exchange of an organisation's local identifiers for things like a patient medical record. It is preferable that an organisation uses their own local system identifier namespace but if that is not available then an organisation can add their ABN or ACN to construct a legal globally unique identifier system for their local identifiers.
 
-The full list of available identifier namespaces can be found by browsing the ns.electronichealth.net.au identifier namespaces [identifier namespaces](http://ns.electronichealth.net.au/browse-identifiers.html); there are two ABN-scoped identifier namespaces available:
+The full list of available identifier namespaces can be found by browsing the ns.electronichealth.net.au [identifier namespaces](http://ns.electronichealth.net.au/browse-identifiers.html); there are two ABN-scoped identifier namespaces available:
 ```
 http://ns.electronichealth.net.au/id/abn-scoped/medicalrecord/1.0
 http://ns.electronichealth.net.au/id/abn-scoped/service-provider-individual/1.0
