@@ -24,7 +24,7 @@ Australian realm implementation guide of the HL7TM FHIR® specification to repre
 
 An ES is an event summary authored by a nominated provider, that contains key pieces of information about an individual’s health status and is useful to a wide range of providers in assessing individuals and delivering care.
 
-A frozen STU3 draft baseline of Event Summary has been created as a release, found here: [ES-1.0.0-2020FEB](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/ES-1.0.0-2020FEB). 
+A frozen STU3 draft baseline of Event Summary has been created as a pre-release, found here: [ES-1.0.0-2020FEB](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/ES-1.0.0-2020FEB). 
 
 Any future work will be directed using R4.
 ## Personal Health Records FHIR IG
@@ -53,10 +53,9 @@ Australian realm implementation guide of the HL7TM FHIR® specification to repre
 
 A SHS is a health summary authored by a nominated provider, that contains key pieces of information about an individual’s health status and is useful to a wide range of providers in assessing individuals and delivering care.
 
-Working on:
-* usage scenarios and implementation guidance to support implementation
-* example resources
-* FHIRPath for invariants
+A frozen STU3 draft baseline of Shared Health Summary has been created as a pre-release, found here: [SHS-1.0.0-2020MAR](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/SHS-1.0.0-2020MAR). 
+
+Any future work will be directed using R4.
 ## Shared Medicines List FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
 
