@@ -31,6 +31,10 @@ Working on:
 * usage scenarios and implementation guidance to support implementation
 * FHIRPath for invariants
 
+## Shared Medicines List FHIR IG
+Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
+
+The specification was frozen and released for trial use. A priority change has been identified to relax MedicationStatement > dosage cardinality to support requirements for ceased medicine items for PSML. This is in progress via [#76](https://github.com/AuDigitalHealth/ci-fhir-stu3/issues/76).
 
 # Frozen work
 ## Event Summary FHIR IG
@@ -40,19 +44,12 @@ An ES is an event summary authored by a nominated provider, that contains key pi
 
 A frozen STU3 draft baseline of Event Summary has been created as a pre-release, found here: [ES-1.0.0-2020FEB](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/ES-1.0.0-2020FEB). 
 
-Any future work will be directed using R4.
 ## Shared Health Summary FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Health Summary (SHS). 
 
 A SHS is a health summary authored by a nominated provider, that contains key pieces of information about an individual’s health status and is useful to a wide range of providers in assessing individuals and delivering care.
 
 A frozen STU3 draft baseline of Shared Health Summary has been created as a pre-release, found here: [SHS-1.0.0-2020MAR](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/SHS-1.0.0-2020MAR). 
-
-Any future work will be directed using R4.
-## Shared Medicines List FHIR IG
-Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
-
-The specification has now been frozen and released for trial use. Feedback and further development will occur in our R4 [ci-fhir-r4](https://github.com/AuDigitalHealth/ci-fhir-r4) repository. 
 
 ## Prescription and Dispense Record Lists FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to support exchange of prescription / dispense lists as a supported medicines list:
@@ -61,8 +58,6 @@ Australian realm implementation guide of the HL7TM FHIR® specification to suppo
 * exchange of a list of prescriptions and dispense records 
 
 A frozen STU3 draft baseline of Prescription and Dispense Record Lists has been created as a pre-release, found here: [PDL-1.0.0-2020MAR](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/PDL-1.0.0-2020MAR).
-
-Any future work will be directed using R4.
 
 # Principles and Conventions
 The pages below outline principles and conventions underpinning the artefacts in this repository:
