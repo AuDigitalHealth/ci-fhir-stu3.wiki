@@ -30,17 +30,6 @@ A PHN is narratives about the patient's healthcare information recorded by the p
 Working on:
 * usage scenarios and implementation guidance to support implementation
 * FHIRPath for invariants
-## Prescription and Dispense Record Lists FHIR IG
-Australian realm implementation guide of the HL7TM FHIR® specification to support exchange of prescription / dispense lists as a supported medicines list:
-* exchange of a list of prescriptions
-* exchange of a list of dispense records
-* exchange of a list of prescriptions and dispense records 
-
-Working on:
-* profile for provenance, composition wrappers (if desired)
-* usage scenarios and implementation guidance to support implementation
-* FHIRPath for invariants
-* mappings into HL7 CDA R2 to support a FHIR-driven CDA implementation guide
 
 
 # Frozen work
@@ -64,6 +53,16 @@ Any future work will be directed using R4.
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
 
 The specification has now been frozen and released for trial use. Feedback and further development will occur in our R4 [ci-fhir-r4](https://github.com/AuDigitalHealth/ci-fhir-r4) repository. 
+
+## Prescription and Dispense Record Lists FHIR IG
+Australian realm implementation guide of the HL7TM FHIR® specification to support exchange of prescription / dispense lists as a supported medicines list:
+* exchange of a list of prescriptions
+* exchange of a list of dispense records
+* exchange of a list of prescriptions and dispense records 
+
+A frozen STU3 draft baseline of Prescription and Dispense Record Lists has been created as a pre-release, found here: [PDL-1.0.0-2020MAR](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/PDL-1.0.0-2020MAR).
+
+Any future work will be directed using R4.
 
 # Principles and Conventions
 The pages below outline principles and conventions underpinning the artefacts in this repository:
