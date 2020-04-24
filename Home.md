@@ -8,24 +8,17 @@ We are in the process of transitioning to R4 as our primary version of FHIR - se
 Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into a cleaner baseline and then frozen. All new work will be in R4.
 
 # Current and ongoing work
-## Advance Care Records FHIR IG
-Australian realm implementation guide of the HL7TM FHIR® specification to represent an Advance Care Planning (ACP) document or an Advance Care Custodian Record (ACDCR).
-
-An ACP document is a copy of a statement of an individual's decisions about their future care, should they become incapable of participating in medical treatment decisions.
-
-An ACDCR is a record of the custodians of an individual's advance care directive.
-
-Working on:
-* usage scenarios and implementation guidance to support implementation
-* example resources
-* FHIRPath for invariants
-
 ## Shared Medicines List FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
 
 The specification was frozen and released for trial use. A priority change has been identified to relax MedicationStatement > dosage cardinality to support requirements for ceased medicine items for PSML. This was completed via [#76](https://github.com/AuDigitalHealth/ci-fhir-stu3/issues/76).
 
 # Frozen work
+## Advance Care Records FHIR IG
+Australian realm implementation guide of the HL7TM FHIR® specification to represent an Advance Care Planning (ACP) document, Goals of Care (GoC), or an Advance Care Custodian Record (ACDCR).
+
+A frozen STU3 draft baseline of Event Summary has been created as a pre-release, found here: [ACR-1.0.0-2020APR](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/ACR-1.0.0-2020APR).
+
 ## Event Summary FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent an Event Summary (ES). 
 
