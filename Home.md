@@ -17,7 +17,7 @@ The specification was frozen and released for trial use. A priority change has b
 ## Advance Care Records FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent an Advance Care Planning (ACP) document, Goals of Care (GoC), or an Advance Care Custodian Record (ACDCR).
 
-A frozen STU3 draft baseline of Event Summary has been created as a pre-release, found here: [ACR-1.0.0-2020APR](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/ACR-1.0.0-2020APR).
+A frozen STU3 draft baseline of Advance Care Records has been created as a pre-release, found here: [ACR-1.0.0-2020APR](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/ACR-1.0.0-2020APR).
 
 ## Event Summary FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent an Event Summary (ES). 
