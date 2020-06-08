@@ -11,7 +11,7 @@ Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into
 ## Shared Medicines List FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
 
-The specification was frozen and released for trial use. A priority change has been identified to relax MedicationStatement > dosage cardinality to support requirements for ceased medicine items for PSML. This was completed via [#76](https://github.com/AuDigitalHealth/ci-fhir-stu3/issues/76).
+The specification was frozen and released for trial use. A priority change has been made to add an extension Dose Administration Aid Medicines Indicator Indicates to support a PSML requirement to indicate whether one or more items in a medicines list are packed in a Dose Administration Aid (DAA). This was completed via [#83](https://github.com/AuDigitalHealth/ci-fhir-stu3/issues/83).
 
 # Frozen work
 ## Advance Care Records FHIR IG
