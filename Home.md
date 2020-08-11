@@ -7,13 +7,20 @@ We are in the process of transitioning to R4 as our primary version of FHIR - se
 
 Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into a cleaner baseline and then frozen. All new work will be in R4.
 
-# Current and ongoing work
-## Shared Medicines List FHIR IG
-Australian realm implementation guide of the HL7TM FHIR® specification to represent a Shared Medicine List (SML). An SML is a practitioner authored list of current and pertinent medicines for a patient, to the best of the author's knowledge. 
-
-The specification was frozen and released for trial use. A priority change has been made to add an extension Dose Administration Aid Medicines Indicator Indicates to support a PSML requirement to indicate whether one or more items in a medicines list are packed in a Dose Administration Aid (DAA). This was completed via [#83](https://github.com/AuDigitalHealth/ci-fhir-stu3/issues/83).
-
 # Frozen work
+
+## Shared Medicines List FHIR IG
+Australian realm implementation guide of the HL7TM FHIR® specification to support exchange of shared medicines list information between healthcare providers. A shared medicines list is a list of medicines, at a point in time, that describes the medicines an individual is taking. 
+
+This implementation guide supports allowing healthcare practitioners, including pharmacists (pharmacist shared medicines list (PSML)), in a range of healthcare settings to record the outcome of consumer consultations regarding their medicines for exchange:
+* exchange of a list of current medicines
+* exchange of a list of ceased medicines
+* exchange of a list of current and ceased medicines
+
+The profiles in this implementation guide are derived from [HL7 AU Base 1.1.1](http://hl7.org.au/fhir/aubase1.1/index.html) and are in transition to FHIR R4 in collaboration with HL7 Australia. Further releases of this implementation guide are also expected to provide support for additional usage scenarios including other authoring entries. 
+
+A Shared Medicines List implementation guide is released for external trial use: [SML-1.2.0-2020JUL](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/SML-1.2.0-2020JUL).
+
 ## Advance Care Records FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent an Advance Care Planning (ACP) document, Goals of Care (GoC), or an Advance Care Custodian Record (ACDCR).
 
