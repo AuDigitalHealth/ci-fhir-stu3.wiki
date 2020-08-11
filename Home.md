@@ -12,7 +12,7 @@ Work will continue in ci-fhir-stu3 to wrap-up current implementation guides into
 ## Shared Medicines List FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to support exchange of shared medicines list information between healthcare providers. A shared medicines list is a list of medicines, at a point in time, that describes the medicines an individual is taking. 
 
-This implementation guide supports allowing healthcare practitioners, including pharmacists (pharmacist shared medicines list (PSML)), in a range of healthcare settings to record the outcome of consumer consultations regarding their medicines for exchange:
+This implementation guide supports healthcare practitioners, including pharmacists (pharmacist shared medicines list (PSML)), in a range of healthcare settings to record the outcome of consumer consultations regarding their medicines for exchange:
 * exchange of a list of current medicines
 * exchange of a list of ceased medicines
 * exchange of a list of current and ceased medicines
