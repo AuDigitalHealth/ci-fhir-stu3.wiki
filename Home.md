@@ -17,9 +17,12 @@ This implementation guide supports allowing healthcare practitioners, including 
 * exchange of a list of ceased medicines
 * exchange of a list of current and ceased medicines
 
-The profiles in this implementation guide are derived from [HL7 AU Base 1.1.1](http://hl7.org.au/fhir/aubase1.1/index.html) and are in transition to FHIR R4 in collaboration with HL7 Australia. Further releases of this implementation guide are also expected to provide support for additional usage scenarios including other authoring entries. 
-
 A Shared Medicines List implementation guide is released for external trial use: [SML-1.2.0-2020JUL](https://github.com/AuDigitalHealth/ci-fhir-stu3/releases/tag/SML-1.2.0-2020JUL).
+
+The profiles in this implementation guide are derived from [HL7 AU Base 1.1.1](http://hl7.org.au/fhir/aubase1.1/index.html) and are in transition to FHIR R4 in collaboration with HL7 Australia. 
+
+Further releases of this implementation guide are also expected to provide support for additional usage scenarios including other authoring entries. 
+
 
 ## Advance Care Records FHIR IG
 Australian realm implementation guide of the HL7TM FHIR® specification to represent an Advance Care Planning (ACP) document, Goals of Care (GoC), or an Advance Care Custodian Record (ACDCR).
