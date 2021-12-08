@@ -171,3 +171,153 @@ Additionally, slice names in the our profiles will be in:
 * camel case starting with a lower case letter; for example, organDonationConsent, specificOrganOrTissue,
 * decided on a case by case basis, for a specific use case
 
+
+## STU3 FHIR IG JSON controller file conventions
+This section outlines metadata for the JSON controller file.
+
+Please refer to the standard documentation on the use of this file: http://wiki.hl7.org/index.php?title=IG_Publisher_Documentation
+
+This file is described as:
+
+When the IG publisher is executed, it is pointed at a control file. This is a json file that contains all the information that the publisher needs to publish the implementation guide.
+
+Filename
+In the format of 'ig-'<implementationguide.name(lowercase)>'-1.json'
+
+eg "ig-eventsummary-1.json"
+
+JSON elements
+Element order
+JSON is indifferent to element order, however to ensure consistency across our IGs, it has been agreed that the order of elements in the JSON file will be as follows.
+
+
+
+legend for Include column:
+
+Y - always include
+
+F - include in final form of the artefact when published for use
+
+N - never include
+
+**Table of elements**
+**Element	Include	   Conventions**
+version Y	'3.0.1'
+paths
+output Y	'output/'<ImplementationGuide.name> eg "output/EventSummary"
+pages Y	'pages/'<ImplementationGuide.name> eg "pages/EventSummary"
+resources Y	'[ "resources", "examples" ]'
+temp Y	'temp'
+qa Y	'qa'
+specification Y	'http://hl7.org/fhir/STU3'
+txCache Y	'txCache'
+history N	Not used (default = no page marked as history page)
+
+sct-edition Y	http://snomed.info/sct/32506021000036107'
+
+This allows use of the Australian edition (with drug extension) of SNOMED CT. Documented in this page: https://confluence.ihtsdotools.org/display/DOC/List+of+SNOMED+CT+Edition+URIs
+
+extraTemplates Y	'["mappings","examples"]'
+source Y	<ImplementationGuide.id>'.xml' , e.g. 'implementationguide-eventsummary-1.xml'
+npm-name Y	'au.electronichealth.'<ImplementationGuide.name(lowercase)>, e.g. 'au.electronichealth.eventsummary'
+
+tool Y	'jekyll'
+license Y	'Apache-2.0'
+canonicalBase Y	'http://ns.electronichealth.net.au/ci/fhir/3.0'
+logging Y '["init", "progress", "context", "html", "tx" ]'
+
+Note this only affects the verbosity of the terminal output of the IG publisher. Currently this JSON node contains an array, with all documented logging options to result in the most verbose logging. This is not a requirement, per se, and is only useful when there is a build failure as the verbose logging can assist troubleshooting.
+
+dependencyList
+name Y	'aubase'
+package N	Not used
+location Y	'http://hl7.org.au/fhir/base'
+version Y	
+either:
+'current-stu3' - for the current build of STU3, or
+for a static HL7 AU version, the specific version number (e.g. 1.1.0). See instructions here about updating for static versions.
+
+source N	Not used
+defaults Y	
+`"defaults": {`
+    `"CapabilityStatement": {"template-base": "capst.html"},`
+    `"ValueSet": {"template-base": "vs.html"},`
+    `"Any": {`
+        `"template-base": "base.html",`
+        `"template-format": "format.html"`
+    `},`
+    `"StructureDefinition": {`
+        `"template-defns": "sd-definitions.html",`
+        `"template-base": "sd.html",`
+        `"template-examples": "sd-examples.html",`
+        `"template-mappings": "sd-mappings.html"`
+    `},`
+    `"StructureMap": {"template-base": "sm.html"},`
+    `"Basic": {"template-base": "ex.html"},`
+    `"CodeSystem": {"template-base": "codesys.html"},`
+    `"ConceptMap": {"template-base": "cm.html"}`
+`},`
+
+resources
+Y	This is where the individualised contents of the Implementation Guide are included, i.e. all StructureDefinition files are listed. But there are no additional CI conventions imposed on this inclusion.
+Unused elements
+fixed-business-version
+N	Not to be used. This imposes a group management of versioning of capability resources in an implementation guide, i.e. all capability resources must have this same fixed-business-version. At this time CI manages all resources individually.
+html-template
+N	
+Not used (default = none)
+
+suppressedWarningFile
+N	
+Not used as no warnings are currently suppressed. (default = none)
+
+suppress-qa
+N	
+Not used as all QA output is necessary for the creation of high quality resources. (default = don't suppress)
+
+npm-template
+N	
+Not used (default - no npm template in use)
+
+jurisdiction
+N	Not used (default - no jurisdiction specified)
+language
+N	Not used (default - no language specified)
+languages
+N	Not used (default - no languages specified)
+pre-process
+N	Not used (default - no pre-processing in use)
+no-inactive-codes
+N	
+Not used (default = false)
+
+broken-links
+N	
+Not used (default = warning)
+
+check-aggregation
+N	Not used
+check-mustSupport
+N	Not used
+append-slash-to-dependency-urls
+N	Not used
+anyExtensionsAllowed
+N	
+Not used - Default produces an 'information' message rather than errors
+
+hintAboutNonMustSupport
+N	Not used
+gen-examples
+N	Not used
+do-transforms
+N	Not used
+extension-domains
+N	Not used
+spreadsheets
+N	Not used
+bundles
+N	Not used
+special-urls
+N	Not used
+swagger
+N	Not used
